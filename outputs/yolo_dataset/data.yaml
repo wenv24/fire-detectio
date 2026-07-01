@@ -1,0 +1,6 @@
+names:
+  0: fire
+nc: 1
+path: C:\Users\27015\Desktop\fire-detection\outputs\yolo_dataset
+train: images/train
+val: images/val
